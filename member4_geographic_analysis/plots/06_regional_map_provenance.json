@@ -1,0 +1,9 @@
+{
+  "input_file": "summary-2022-2025.csv",
+  "input_sha256": "50b9d7ed6f885d5d74b01842dd417f5974f7ddd0f0b3a4c7b41061b5c0915e63",
+  "boundaries_sha256": "6e7bb086a3c791490361968a3094f377f7726c5d0c4900fec03cc42db2305a3d",
+  "geographies": "50 states + DC; colored by the four Census regions",
+  "flight_total": 16665904,
+  "measure": "EveningPenaltyPP",
+  "aggregation": "100 * (sum(evening delayed)/sum(evening total) - sum(morning delayed)/sum(morning total))"
+}
